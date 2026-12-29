@@ -4,10 +4,13 @@
 
 **Портативная рабочая доска для аниматоров**
 
-[Скачать для Windows](https://github.com/QwertNikol/MotionBoard-Releases/releases/latest) · [Все релизы](https://github.com/QwertNikol/MotionBoard-Releases/releases) · [English](#english)
+## [⬇ Скачать MotionBoard для Windows](https://github.com/QwertNikol/MotionBoard-Releases/releases/download/v1.0.9/MotionBoard-v1.0.9-portable.zip)
+
+**Windows x64 · Portable · 72 МБ**
+
+[Все релизы](https://github.com/QwertNikol/MotionBoard-Releases/releases) · [English](#english)
 
 </div>
-
 MotionBoard — рабочее пространство для анализа движения, просмотра 3D-анимаций, работы с референсами и визуальными заметками.
 
 ### Возможности
