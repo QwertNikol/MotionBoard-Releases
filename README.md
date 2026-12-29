@@ -4,7 +4,7 @@
 
 **Портативная рабочая доска для аниматоров**
 
-## [⬇ Скачать MotionBoard для Windows](https://github.com/QwertNikol/MotionBoard-Releases/releases/download/v1.0.9/MotionBoard-v1.0.9-portable.zip)
+## [⬇ Скачать MotionBoard для Windows](https://github.com/QwertNikol/MotionBoard-Releases/releases/download/1.0.9/MotionBoard-v1.0.9-portable.zip)
 
 **Windows x64 · Portable · 72 МБ**
 
