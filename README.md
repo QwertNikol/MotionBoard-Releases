@@ -1,41 +1,48 @@
 <div align="center">
 
-# MotionRef
+# MotionBoard
 
-**Портативная доска референсов для аниматоров**
+**Портативная рабочая доска для аниматоров**
 
 [Скачать для Windows](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) · [Все релизы](https://github.com/QwertNikol/MotionRef-Releases/releases) · [English](#english)
 
 </div>
 
-MotionRef помогает разбирать движение по кадрам, сравнивать анимацию с референсом и держать материалы перед глазами во время работы.
+MotionBoard — рабочее пространство для анализа движения, просмотра 3D-анимаций, работы с референсами и визуальными заметками.
 
 ### Возможности
 
 | | |
 | --- | --- |
-| **Доска** | Видео, GIF, изображения, текстовые заметки и рисунки в одном рабочем пространстве. |
-| **Проигрыватель** | Покадровая перемотка, настройка скорости и обрезка видео по времени. |
-| **Ключевые кадры** | Сохранение кадров из видео, раскладка GIF и просмотр списком, каруселью или стопкой. |
-| **Compare** | Синхронное воспроизведение двух наложенных видео с подвижным разделителем. |
-| **Рисование** | Пометки на кадрах и в любом месте доски, ластик, стабилизация кисти и Onion Skin. |
-| **Работа с объектами** | Кадрирование, поворот, отражение и блокировка положения. |
-| **Режим окна** | Прозрачный фон с пропуском кликов через пустые области, режим поверх окон и настраиваемые хоткеи. |
-| **Сохранение и экспорт** | Доски `.mref`, видео в MP4 и GIF, изображения и отдельные кадры в PNG. |
+| **Доска** | Видео, GIF, изображения, 3D-модели, текстовые заметки и рисунки в одном пространстве. |
+| **Проигрыватель** | Покадровая перемотка, изменение скорости, зацикливание и монтаж. |
+| **Синхронное воспроизведение** | Одновременное воспроизведение видео, GIF и 3D-анимаций. |
+| **3D-вьюпорт** | Просмотр OBJ и FBX, воспроизведение анимаций, управление камерой, отображение скелета и режим силуэта. |
+| **Манекен** | Автоматическое отображение манекена для поддерживаемых персонажных анимаций без меша. |
+| **3D-проекции** | До шести синхронизированных дополнительных видов модели с независимыми камерами. |
+| **In Place** | Фиксация перемещения персонажа по выбранным осям. |
+| **Ключевые кадры** | Сохранение кадров из видео и 3D-анимаций, просмотр списком, каруселью или стопкой. |
+| **Compare** | Сравнение двух видео с подвижным разделителем. |
+| **Рисование** | Рисование поверх видео, изображений, 3D-вьюпортов и в любом месте доски. Ластик, стабилизация кисти, Onion Skin и пипетка. |
+| **Работа с объектами** | Кадрирование, поворот, отражение, групповой выбор и блокировка положения. |
+| **Оформление** | Тёмная, светлая и прозрачная темы, настройка цветов, теней и горячих клавиш. |
+| **Режим окна** | Прозрачный фон с пропуском кликов через пустые области и режим поверх всех окон. |
+| **Экспорт** | MP4, GIF и PNG. Экспорт 3D-анимаций в 720p, 1080p и 1440p, настройка сжатия видео. |
+| **Автообновление** | Установка новых версий непосредственно из приложения. |
 
 ### Быстрый старт
 
 1. Скачай архив `MotionRef-…-portable.zip` из [последнего релиза](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) и распакуй его целиком.
-2. Запусти `MotionRef.exe` и перетащи материалы на доску.
+2. Запусти `MotionBoard.exe` и перетащи материалы на доску.
 3. Нажми **H**, чтобы открыть панель горячих клавиш.
 
-Новые версии можно установить из самого приложения.
+Установка не требуется.
 
 ---
 
 ## English
 
-**MotionRef is a portable reference board for animators on Windows.** Study motion frame by frame, compare animation with reference footage, and keep your references in view while you work.
+**MotionBoard is a portable workspace for animators on Windows.** Designed for motion analysis, 3D animation playback, reference management, and visual annotations.
 
 [Download for Windows](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) · [All releases](https://github.com/QwertNikol/MotionRef-Releases/releases)
 
@@ -43,19 +50,26 @@ MotionRef помогает разбирать движение по кадрам
 
 | | |
 | --- | --- |
-| **Reference board** | Keep videos, GIFs, images, text notes, and drawings in one workspace. |
-| **Playback** | Step through frames, adjust playback speed, and trim clips. |
-| **Keyframes** | Save video frames, extract GIF frames, and browse them in a list, carousel, or stack. |
-| **Compare** | Play two overlaid videos in sync and reveal either one with a draggable wipe divider. |
-| **Drawing** | Annotate individual frames or draw anywhere on the board, with an eraser, brush stabilization, and onion skinning. |
-| **Object controls** | Crop, rotate, flip, and lock objects in place. |
-| **Window controls** | Use a transparent background with click-through empty areas, keep the window on top, and customize shortcuts. |
-| **Save and export** | Save `.mref` boards, export MP4 or GIF videos, and save images or individual frames as PNG. |
+| **Board** | Organize videos, GIFs, images, 3D models, text notes, and drawings in one workspace. |
+| **Playback** | Frame-by-frame navigation, adjustable playback speed, looping, and trimming. |
+| **Synchronized playback** | Play videos, GIFs, and 3D animations together. |
+| **3D viewport** | OBJ and FBX support, animation playback, camera controls, skeleton visualization, and silhouette mode. |
+| **Mannequin** | Automatically display an adaptive mannequin for supported meshless character animations. |
+| **3D projections** | Up to six synchronized additional views with independent cameras. |
+| **In Place** | Lock character translation along selected axes. |
+| **Keyframes** | Capture frames from videos and 3D animations, browse them in a list, carousel, or stack. |
+| **Compare** | Compare two videos using a draggable wipe divider. |
+| **Drawing** | Draw over videos, images, 3D viewports, or anywhere on the board. Includes an eraser, brush stabilization, onion skinning, and an eyedropper. |
+| **Object controls** | Crop, rotate, flip, select multiple objects, and lock their positions. |
+| **Appearance** | Dark, light, and transparent themes, customizable colors, shadows, and shortcuts. |
+| **Window controls** | Transparent background with click-through empty areas and always-on-top mode. |
+| **Export** | MP4, GIF, and PNG. Export 3D animations at 720p, 1080p, or 1440p with video compression controls. |
+| **Automatic updates** | Install new versions directly from the application. |
 
 ### Quick start
 
 1. Download `MotionRef-…-portable.zip` from the [latest release](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) and extract the entire archive.
-2. Run `MotionRef.exe` and drag your references onto the board.
+2. Run `MotionBoard.exe` and drag your references onto the board.
 3. Press **H** to open the keyboard shortcuts panel.
 
-New versions can be installed from within the app.
+No installation required.
