@@ -4,7 +4,7 @@
 
 **Портативная рабочая доска для аниматоров**
 
-[Скачать для Windows](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) · [Все релизы](https://github.com/QwertNikol/MotionRef-Releases/releases) · [English](#english)
+[Скачать для Windows](https://github.com/QwertNikol/MotionBoard-Releases/releases/latest) · [Все релизы](https://github.com/QwertNikol/MotionBoard-Releases/releases) · [English](#english)
 
 </div>
 
@@ -27,12 +27,13 @@ MotionBoard — рабочее пространство для анализа д
 | **Работа с объектами** | Кадрирование, поворот, отражение, групповой выбор и блокировка положения. |
 | **Оформление** | Тёмная, светлая и прозрачная темы, настройка цветов, теней и горячих клавиш. |
 | **Режим окна** | Прозрачный фон с пропуском кликов через пустые области и режим поверх всех окон. |
+| **Сохранение** | Доски в формате `.mbrd` с медиафайлами, рисунками и настройками объектов. |
 | **Экспорт** | MP4, GIF и PNG. Экспорт 3D-анимаций в 720p, 1080p и 1440p, настройка сжатия видео. |
 | **Автообновление** | Установка новых версий непосредственно из приложения. |
 
 ### Быстрый старт
 
-1. Скачай архив `MotionRef-…-portable.zip` из [последнего релиза](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) и распакуй его целиком.
+1. Скачай архив `MotionBoard-…-portable.zip` из [последнего релиза](https://github.com/QwertNikol/MotionBoard-Releases/releases/latest) и распакуй его целиком.
 2. Запусти `MotionBoard.exe` и перетащи материалы на доску.
 3. Нажми **H**, чтобы открыть панель горячих клавиш.
 
@@ -44,7 +45,7 @@ MotionBoard — рабочее пространство для анализа д
 
 **MotionBoard is a portable workspace for animators on Windows.** Designed for motion analysis, 3D animation playback, reference management, and visual annotations.
 
-[Download for Windows](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) · [All releases](https://github.com/QwertNikol/MotionRef-Releases/releases)
+[Download for Windows](https://github.com/QwertNikol/MotionBoard-Releases/releases/latest) · [All releases](https://github.com/QwertNikol/MotionBoard-Releases/releases)
 
 ### Features
 
@@ -63,12 +64,13 @@ MotionBoard — рабочее пространство для анализа д
 | **Object controls** | Crop, rotate, flip, select multiple objects, and lock their positions. |
 | **Appearance** | Dark, light, and transparent themes, customizable colors, shadows, and shortcuts. |
 | **Window controls** | Transparent background with click-through empty areas and always-on-top mode. |
+| **Save** | Save `.mbrd` boards with embedded media, drawings, and object settings. |
 | **Export** | MP4, GIF, and PNG. Export 3D animations at 720p, 1080p, or 1440p with video compression controls. |
 | **Automatic updates** | Install new versions directly from the application. |
 
 ### Quick start
 
-1. Download `MotionRef-…-portable.zip` from the [latest release](https://github.com/QwertNikol/MotionRef-Releases/releases/latest) and extract the entire archive.
+1. Download `MotionBoard-…-portable.zip` from the [latest release](https://github.com/QwertNikol/MotionBoard-Releases/releases/latest) and extract the entire archive.
 2. Run `MotionBoard.exe` and drag your references onto the board.
 3. Press **H** to open the keyboard shortcuts panel.
 
